@@ -1,0 +1,29 @@
+/* Sushi Battle: compact interface safe on small Windows screens */
+.app-root { -fx-background-color: #fff7ee; -fx-font-family: "Segoe UI", "Arial", sans-serif; }
+.header { -fx-padding: 11 20 10 20; -fx-background-color: #fff2e8; -fx-border-color: #e8cebc; -fx-border-width: 0 0 1 0; }
+.eyebrow { -fx-text-fill: #b85b4a; -fx-font-size: 9px; -fx-font-weight: bold; }
+.main-title { -fx-text-fill: #623926; -fx-font-size: 25px; -fx-font-weight: bold; }
+.subtitle { -fx-text-fill: #976a53; -fx-font-size: 11px; }
+.connect-panel { -fx-background-color: #fffefd; -fx-background-radius: 12; -fx-border-color: #ead4c4; -fx-border-radius: 12; -fx-padding: 10; -fx-max-width: 640px; }
+.section-title { -fx-text-fill: #86503a; -fx-font-size: 12px; -fx-font-weight: bold; }
+.field-label { -fx-text-fill: #9c715a; -fx-font-size: 9px; -fx-font-weight: bold; }
+.text-field { -fx-background-color: #fff9f5; -fx-background-radius: 7; -fx-border-color: #ecd9c8; -fx-border-radius: 7; -fx-text-fill: #58382b; -fx-prompt-text-fill: #b29a87; -fx-padding: 7; }
+.text-field:focused { -fx-border-color: #dd886c; }
+.connect-button, .rematch-button { -fx-background-color: #d95f55; -fx-background-radius: 8; -fx-text-fill: white; -fx-font-size: 11px; -fx-font-weight: bold; -fx-padding: 8 12; -fx-cursor: hand; }
+.connect-button:hover, .rematch-button:hover { -fx-background-color: #ba4b45; }
+.connect-button:disabled, .rematch-button:disabled { -fx-opacity: .65; }
+.info-panel { -fx-background-color: #ffe7d7; -fx-background-radius: 9; -fx-padding: 8 12; }
+.info-item { -fx-text-fill: #663c2c; -fx-font-size: 11px; -fx-font-weight: bold; }
+.status-text { -fx-text-fill: #673d32; -fx-font-size: 13px; -fx-font-weight: bold; -fx-alignment: center; -fx-text-alignment: center; -fx-padding: 2; }
+.game-board { -fx-padding: 9; -fx-background-color: #76533c; -fx-background-radius: 15; -fx-border-color: #63412d; -fx-border-radius: 15; }
+.square { -fx-background-color: #fff3e6; -fx-background-radius: 11; -fx-border-color: #e9cdb1; -fx-border-width: 1; -fx-border-radius: 11; -fx-font-size: 36px; -fx-font-weight: bold; -fx-text-fill: #7d5a42; -fx-cursor: hand; }
+.square:hover { -fx-background-color: #fffdfa; -fx-border-color: #e99f77; }
+.square:disabled { -fx-opacity: 1; }
+.square.x-mark { -fx-text-fill: #8e5435; }
+.square.o-mark { -fx-text-fill: #d94f54; }
+.square.winning-square { -fx-background-color: #fff0bb; -fx-border-width: 3; -fx-border-color: #edb844; }
+.rematch-button { -fx-min-width: 170; }
+.footer { -fx-background-color: #fff2e8; -fx-border-color: #e8cebc; -fx-border-width: 1 0 0 0; -fx-padding: 6; }
+.footer .label { -fx-text-fill: #a5775f; -fx-font-size: 9px; }
+.arena-scroll { -fx-background: #fff7ee; -fx-background-color: #fff7ee; -fx-background-insets: 0; -fx-padding: 0; }
+.arena-scroll > .viewport { -fx-background-color: #fff7ee; }
